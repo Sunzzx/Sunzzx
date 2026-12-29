@@ -29,5 +29,4 @@ AI & quantitative systems researcher building autonomous agents, ML pipelines, q
 
 ### Background
 - Dual IIT Scholar: IIT Madras (BS Data Science) & IIT Patna (B.Sc. Computer Science & Data Analytics); University of Delhi (B.A. Economics)
-- WorldQuant Brain Quantitative Alpha Research Consultant
-- Summer Research Intern (IIT Goa & Tezpur University, 2026) · GirlScript Summer of Code Mentor
+
